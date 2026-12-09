@@ -10,7 +10,7 @@ Este baseline é uma solução de referência para a task Caos Laboratorial. Seu
 
 ## Como funciona
 
-O projeto utiliza OpenCV para extrair características visuais das imagens, transformando-as em dados numéricos.
+O algoritmo utiliza OpenCV para extrair características visuais das imagens, transformando-as em dados numéricos.
 
 São extraídas 168 características por imagem, incluindo informações sobre cores, brilho, tons de cinza e bordas.
 
