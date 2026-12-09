@@ -1,7 +1,5 @@
 # Caos Laboratorial 
 
-## Sobre o projeto
-
 Este baseline é uma solução de referência para a task Caos Laboratorial. Seu objetivo é analisar imagens de placas de Petri e realizar três tarefas:
 
 - Identificar a espécie bacteriana;
