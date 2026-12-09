@@ -1,5 +1,4 @@
-# Caos_laboratorial
-# Caos Laboratorial — Baseline
+# Caos Laboratorial 
 
 ## Sobre o projeto
 
